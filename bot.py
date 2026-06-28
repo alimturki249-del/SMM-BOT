@@ -8,10 +8,10 @@ import logging
 
 from config import BOT_TOKEN
 from database import init_db
-from handlers.admin import register_admin_handlers
-from handlers.user import register_user_handlers
-from handlers.payments import register_payment_handlers
-from handlers.broadcast import register_broadcast_handlers
+from admin import register_admin_handlers
+from user import register_user_handlers
+from payments import register_payment_handlers
+from broadcast import register_broadcast_handlers
 
 logging.basicConfig(
     level=logging.INFO,
